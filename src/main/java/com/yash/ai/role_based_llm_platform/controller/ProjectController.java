@@ -52,6 +52,7 @@ public class ProjectController {
     /**
      * GET /project/by-backend?backendServiceName=user-service
      * All frontend projects generated for a specific backend service.
+     * deepseek-coder:6.7b
      */
     @GetMapping("/by-backend")
     public ResponseEntity<List<ProjectSummary>> listByBackend(

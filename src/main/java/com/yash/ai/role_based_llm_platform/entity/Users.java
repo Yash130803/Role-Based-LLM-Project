@@ -5,7 +5,7 @@ import lombok.*;
 
 import java.util.UUID;
 
-@Table(name = "users")
+@Table(name = "ai_users")
 @AllArgsConstructor
 @NoArgsConstructor
 @Data
@@ -13,12 +13,12 @@ import java.util.UUID;
 @Entity
 public class Users {
 
+    @Id
     @GeneratedValue(strategy = GenerationType.IDENTITY)
     @Column(name = "id")
-    private Integer id ;
+    private Integer id;
 
-    @Id
-    @Column(name = "uuid")
+    @Column(name = "uuid", unique = true, nullable = false)
     private UUID uuid;
 
     @Column(name = "name")

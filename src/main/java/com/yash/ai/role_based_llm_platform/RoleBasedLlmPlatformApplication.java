@@ -4,9 +4,9 @@ import org.springframework.boot.SpringApplication;
 import org.springframework.boot.autoconfigure.SpringBootApplication;
 
 /**
- * Main class sits at the ROOT package — Spring Boot auto-scans all subpackages:
- *  controller, service, repo, client, entity, dto
- * No @EnableJpaRepositories or @EntityScan needed.
+ * Main class at the ROOT package.
+ * Spring Boot auto-scans all subpackages automatically:
+ * controller, service, repo, client, entity — no extra annotations needed.
  */
 @SpringBootApplication
 public class RoleBasedLlmPlatformApplication {
